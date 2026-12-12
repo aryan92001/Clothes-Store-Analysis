@@ -164,23 +164,11 @@ The project covers the following major analysis areas:
 
 ### 1. Sales vs Orders Analysis
 
-This analysis evaluates monthly sales revenue and order volumes throughout 2022.
+Analyzes monthly sales revenue and order volumes to evaluate the store's sales performance throughout the year.
 
-**Key Business Questions:**
-- How much revenue was generated each month?
-- Which month recorded the highest sales?
-- Which month recorded the lowest sales?
-- How did order volumes change throughout the year?
-- Is there a relationship between sales revenue and order volume?
+### 2. Men vs Women Analysis
 
-### 2. Men vs Women Sales Analysis
-
-This analysis compares the total sales contribution of male and female customers.
-
-**Key Business Questions:**
-- Which gender contributes more to total sales?
-- What is the difference in purchasing contribution?
-- How does customer gender influence sales performance?
+Compares sales contributions from male and female customers to understand gender-based purchasing patterns.
 
 ### 3. Order Status Analysis
 
@@ -193,23 +181,11 @@ The workbook includes four order statuses:
 - Refunded
 - Returned
 
-**Key Business Questions:**
-- How many orders were successfully delivered?
-- How many orders were cancelled?
-- What is the number of refunded orders?
-- How many orders were returned?
-- What percentage of orders were successfully delivered?
-
 ### 4. State-Wise Sales Analysis
 
 This analysis identifies sales performance across different Indian states.
 
 It helps understand geographical sales distribution and identify important sales-contributing regions.
-
-**Key Business Questions:**
-- Which state generates the highest sales?
-- Which states contribute significantly to total revenue?
-- How does sales performance vary geographically?
 
 ### 5. Age & Gender Analysis
 
@@ -220,11 +196,6 @@ The dataset includes three customer age classifications:
 - Teenager
 - Adult
 - Senior
-
-**Key Business Questions:**
-- Which age group contributes more to customer orders?
-- How do male and female purchasing patterns differ?
-- Which customer segment represents the largest share?
 
 ### 6. Sales Channel Analysis
 
@@ -239,11 +210,6 @@ The workbook includes the following channels:
 - Meesho
 - Nalli
 - Others
-
-**Key Business Questions:**
-- Which platform generates the highest order volume?
-- Which sales channel contributes the largest share of orders?
-- How are orders distributed across different platforms?
 
 ---
 
